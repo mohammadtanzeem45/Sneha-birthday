@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Sneha ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;font-family:Georgia,serif;text-align:center;
+ color:#71334f;background:linear-gradient(135deg,#ffe0ed,#fff2f7,#fce4ec);
+ min-height:100vh;overflow-x:hidden
+}
+main{padding:35px 18px;max-width:850px;margin:auto}
+h1{font-size:clamp(36px,9vw,60px);color:#d63384;margin:18px 0}
+h2{color:#c04478}
+p{font-size:18px;line-height:1.7}
+button{
+ background:#e75491;color:white;border:0;border-radius:30px;
+ padding:15px 27px;font-size:17px;cursor:pointer;margin:12px;
+ box-shadow:0 5px 15px #d98aa8
+}
+section{margin:38px auto;padding:25px;background:#ffffffb8;
+ border-radius:22px;box-shadow:0 5px 20px #e8b8ca}
+.hidden{display:none}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.gallery img{width:100%;height:190px;object-fit:cover;
+ border-radius:14px;border:4px solid white}
+.heart{position:fixed;bottom:-30px;animation:float 7s linear infinite;
+ font-size:24px;pointer-events:none}
+@keyframes float{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+@media(min-width:600px){.gallery{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<main>
+<div style="font-size:45px">🎂 💗 🌸</div>
+<h1>Happy Birthday Sneha!</h1>
+<p>A little surprise for someone very special.</p>
+<button onclick="surprise()">Open Your Surprise 💌</button>
+
+<div id="surprise" class="hidden">
+<section>
+<h2>Dear Sneha ❤️</h2>
+<p>
+Happy Birthday to my amazing best friend!
+You are one of the most special people in my life.
+Thank you for all the smiles, memories, laughter
+and beautiful moments. May your life always be
+filled with happiness, success and endless love.
+</p>
+<p><b>Stay happy, keep smiling and never change! 🦋</b></p>
+<h2>Lots of love, Your Best Friend 💕</h2>
+</section>
+
+<section>
+<h2>Our Beautiful Memories 📸</h2>
+<p>Six little moments to remember forever.</p>
+<div class="gallery">
+<img src="photo1.jpg" alt="Memory 1">
+<img src="photo2.jpg" alt="Memory 2">
+<img src="photo3.jpg" alt="Memory 3">
+<img src="photo4.jpg" alt="Memory 4">
+<img src="photo5.jpg" alt="Memory 5">
+<img src="photo6.jpg" alt="Memory 6">
+</div>
+<p>Every memory with you is special! 💖</p>
+</section>
+
+<section>
+<h2>One More Wish 🌷</h2>
+<p>May this new year of your life be even more beautiful than the last. Happy Birthday once again, Sneha!</p>
+<div style="font-size:40px">🎁 🎈 🦋 💗</div>
+</section>
+</div>
+</main>
+<script>
+function surprise(){
+ document.getElementById("surprise").classList.remove("hidden");
+ window.scrollTo({top:document.body.scrollHeight,behavior:"smooth"});
+}
+for(let i=0;i<18;i++){
+ let h=document.createElement("div");
+ h.className="heart";h.textContent=["💗","💕","🌸","🦋"][i%4];
+ h.style.left=Math.random()*100+"%";
+ h.style.animationDelay=Math.random()*7+"s";
+ document.body.appendChild(h);
+}
+</script>
+</body>
+</html>
